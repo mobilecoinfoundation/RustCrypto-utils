@@ -1,11 +1,10 @@
 [package]
 name = "block-buffer"
-version = "0.12.1"
+version = "0.12.2"
 authors = ["RustCrypto Developers"]
 edition = "2024"
 rust-version = "1.85"
 documentation = "https://docs.rs/block-buffer"
-readme = "README.md"
 repository = "https://github.com/RustCrypto/utils"
 license = "MIT OR Apache-2.0"
 keywords = ["block", "buffer"]
